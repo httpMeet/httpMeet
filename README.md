@@ -9,7 +9,7 @@ I build backend systems, APIs, and full-stack applications with a focus on
 
 <br>
 
-<a href="https://gandhimeet.me">
+<a href="https://gandhimeet.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-gandhimeet.me-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/gandhimeet1/">
