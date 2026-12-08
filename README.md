@@ -204,7 +204,7 @@ Exploring
 
 ### Let's Build Something Useful.
 
-<a href="https://gandhimeet.me">
+<a href="https://gandhimeet.vercel.app">
   <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
