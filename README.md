@@ -9,13 +9,13 @@ I build backend systems, APIs, and full-stack applications with a focus on
 
 <br>
 
-<a href="https://gandhimeet.vercel.app/">
+<a href="https://gandhimeet.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-gandhimeet.me-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
-<a href="https://www.linkedin.com/in/gandhimeet1/">
+<a href="https://www.linkedin.com/in/gandhimeet1/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-Meet%20Gandhi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="mailto:gandhimeet1104@gmail.com">
+<a href="mailto:gandhimeet1104@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
